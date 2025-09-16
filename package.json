@@ -1,0 +1,12 @@
+{
+  "name": "math-solver",
+  "version": "1.0.0",
+  "description": "Math-solver potato redirector with encoded links",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
