@@ -18,7 +18,7 @@ app.get("/", (req, res) => {
   res.send(`
     <h1>Math-solver</h1>
     <form method="POST" action="/encode">
-      <input name="url" placeholder="https://example.com" style="width:300px;" />
+      <input name="url" placeholder="https://youtube.com" style="width:300px;" />
       <button type="submit">Make potato link</button>
     </form>
     <p>Press "0" to panic (go to example.com)</p>
